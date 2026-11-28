@@ -60,5 +60,5 @@ export interface CheckerResult {
    *
    * This only makes sense for scheduled TODOs, like times or deadlines.
    */
-  expirationDate?: Date;
+  expirationDate?: Date | undefined;
 }

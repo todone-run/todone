@@ -21,11 +21,11 @@ class UnhandledUrlError extends Error {
 
 export interface CliReporterOptions {
   /** The locale to format dates with. Defaults to the system locale. */
-  locale?: string;
+  locale?: string | undefined;
   /** Only print expired results. */
-  onlyExpired?: boolean;
+  onlyExpired?: boolean | undefined;
   /** What to do when no plugin returns a result for a URL. */
-  unhandledUrls?: UnhandledUrls;
+  unhandledUrls?: UnhandledUrls | undefined;
 }
 
 export const cliReporter = ({

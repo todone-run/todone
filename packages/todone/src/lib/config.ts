@@ -70,7 +70,7 @@ export const loadConfigFile = async (path?: string) => {
   const { config } = await loadConfig({
     name: "todone",
     rcFile: false,
-    cwd: path,
+    ...(path !== undefined && { cwd: path }),
   });
   return config;
 };
