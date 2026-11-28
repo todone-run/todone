@@ -20,4 +20,4 @@ runs:
 
     - if: ${{ inputs.yarn }}
       shell: bash
-      run: yarn install --immutable
+      run: mise deps
