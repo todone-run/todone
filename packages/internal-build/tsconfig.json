@@ -1,4 +1,4 @@
 {
-  "extends": "@todone/internal-build/tsconfig",
+  "extends": "@cprecioso/tsconfig/node-native",
   "include": ["src/**/*"]
 }

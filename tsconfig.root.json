@@ -1,5 +1,5 @@
 {
-  "extends": "@cprecioso/tsconfig/node-native",
+  "extends": "@todone/internal-build/tsconfig",
   "include": ["./*"],
   "exclude": ["node_modules", "packages"]
 }
