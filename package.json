@@ -39,6 +39,7 @@
     "@commitlint/cli": "21.2.4",
     "@commitlint/config-conventional": "21.2.4",
     "@commitlint/types": "21.2.3",
+    "@cprecioso/tsconfig": "4.1.0",
     "@todone/plugin-date": "workspace:*",
     "@todone/plugin-github": "workspace:*",
     "@vitest/coverage-v8": "5.1.0",
