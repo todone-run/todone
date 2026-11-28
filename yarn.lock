@@ -1712,6 +1712,7 @@ __metadata:
     "@commitlint/cli": "npm:21.2.4"
     "@commitlint/config-conventional": "npm:21.2.4"
     "@commitlint/types": "npm:21.2.3"
+    "@cprecioso/tsconfig": "npm:4.1.0"
     "@todone/plugin-date": "workspace:*"
     "@todone/plugin-github": "workspace:*"
     "@vitest/coverage-v8": "npm:5.1.0"

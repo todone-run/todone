@@ -1,0 +1,5 @@
+{
+  "extends": "@cprecioso/tsconfig/node-native",
+  "include": ["./*"],
+  "exclude": ["node_modules", "packages"]
+}
