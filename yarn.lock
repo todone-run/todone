@@ -1729,7 +1729,7 @@ __metadata:
     prettier-plugin-sh: "npm:0.20.2"
     todone: "workspace:*"
     typedoc: "npm:0.28.20"
-    typedoc-plugin-dt-links: "npm:2.0.81"
+    typedoc-plugin-dt-links: "npm:2.0.82"
     typedoc-plugin-mdn-links: "npm:5.1.1"
     typescript: "npm:6.0.3"
     vite: "npm:8.3.8"
@@ -4695,12 +4695,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"typedoc-plugin-dt-links@npm:2.0.81":
-  version: 2.0.81
-  resolution: "typedoc-plugin-dt-links@npm:2.0.81"
+"typedoc-plugin-dt-links@npm:2.0.82":
+  version: 2.0.82
+  resolution: "typedoc-plugin-dt-links@npm:2.0.82"
   peerDependencies:
     typedoc: 0.28.x
-  checksum: 10/e78ee4e0f8aee2601a58794811140fbc753c81e9967f075dbd13c83cabc02399912172cd1adff83dfa88cd203b0e55138c22f19bc77c9e74c133ad659aa10868
+  checksum: 10/db732a8351a5ff0993e0a9ed6ba302984b5773f4cdf78a0b2320189e2ea591846bf0b49d485357ab8dbd6d2d2cc394aa27bbb64f763acaf1e6f92c4e8a80a3fd
   languageName: node
   linkType: hard
 
