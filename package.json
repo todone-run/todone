@@ -46,7 +46,7 @@
     "@vitest/coverage-v8": "5.1.1",
     "@yarnpkg/types": "4.0.1",
     "husky": "9.1.7",
-    "lint-staged": "17.6.1",
+    "lint-staged": "17.6.2",
     "nx": "24.0.6",
     "oxlint": "1.94.0",
     "oxlint-tsgolint": "7.0.2008",
