@@ -36,20 +36,20 @@
     "lint:lint": "oxlint"
   },
   "devDependencies": {
-    "@commitlint/cli": "21.2.4",
-    "@commitlint/config-conventional": "21.2.4",
-    "@commitlint/types": "21.2.3",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
+    "@commitlint/types": "21.3.0",
     "@cprecioso/tsconfig": "4.1.0",
     "@todone/internal-build": "workspace:*",
     "@todone/plugin-date": "workspace:*",
     "@todone/plugin-github": "workspace:*",
-    "@vitest/coverage-v8": "5.1.1",
+    "@vitest/coverage-v8": "5.1.2",
     "@yarnpkg/types": "4.0.1",
     "husky": "9.1.7",
-    "lint-staged": "17.6.2",
-    "nx": "24.0.6",
-    "oxlint": "1.94.0",
-    "oxlint-tsgolint": "7.0.2008",
+    "lint-staged": "17.6.3",
+    "nx": "24.1.0",
+    "oxlint": "1.95.0",
+    "oxlint-tsgolint": "7.0.2009",
     "prettier": "3.10.1",
     "prettier-plugin-organize-imports": "4.3.0",
     "prettier-plugin-pkg": "0.22.1",
@@ -59,8 +59,8 @@
     "typedoc-plugin-dt-links": "2.0.82",
     "typedoc-plugin-mdn-links": "5.1.1",
     "typescript": "6.0.3",
-    "vite": "8.3.8",
-    "vitest": "5.1.1"
+    "vite": "8.4.0",
+    "vitest": "5.1.2"
   },
   "nx": {
     "implicitDependencies": [
