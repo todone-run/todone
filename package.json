@@ -47,10 +47,10 @@
     "@yarnpkg/types": "4.0.1",
     "husky": "9.1.7",
     "lint-staged": "17.6.3",
-    "nx": "24.1.0",
+    "nx": "24.1.1",
     "oxlint": "1.96.0",
     "oxlint-tsgolint": "7.0.2009",
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "prettier-plugin-organize-imports": "4.3.0",
     "prettier-plugin-pkg": "0.22.1",
     "prettier-plugin-sh": "0.20.2",
@@ -59,7 +59,7 @@
     "typedoc-plugin-dt-links": "2.0.83",
     "typedoc-plugin-mdn-links": "5.1.1",
     "typescript": "6.0.3",
-    "vite": "8.4.0",
+    "vite": "8.4.1",
     "vitest": "5.1.2"
   },
   "nx": {
