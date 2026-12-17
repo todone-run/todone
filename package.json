@@ -48,7 +48,7 @@
     "husky": "9.1.7",
     "lint-staged": "17.7.0",
     "nx": "24.1.1",
-    "oxlint": "1.96.0",
+    "oxlint": "1.97.0",
     "oxlint-tsgolint": "7.0.2009",
     "prettier": "3.10.2",
     "prettier-plugin-organize-imports": "4.3.0",
@@ -59,7 +59,7 @@
     "typedoc-plugin-dt-links": "2.0.84",
     "typedoc-plugin-mdn-links": "5.1.1",
     "typescript": "6.0.3",
-    "vite": "8.4.1",
+    "vite": "8.4.2",
     "vitest": "5.1.2"
   },
   "nx": {
