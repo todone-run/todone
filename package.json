@@ -47,7 +47,7 @@
     "@yarnpkg/types": "4.0.1",
     "husky": "9.1.7",
     "lint-staged": "17.7.1",
-    "nx": "24.1.1",
+    "nx": "24.2.1",
     "oxlint": "1.99.0",
     "oxlint-tsgolint": "7.1.2000",
     "prettier": "3.10.3",
@@ -59,7 +59,7 @@
     "typedoc-plugin-dt-links": "2.0.86",
     "typedoc-plugin-mdn-links": "5.1.1",
     "typescript": "6.0.3",
-    "vite": "8.4.5",
+    "vite": "8.4.6",
     "vitest": "5.1.2"
   },
   "nx": {
